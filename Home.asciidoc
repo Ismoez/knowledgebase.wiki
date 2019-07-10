@@ -4,6 +4,6 @@ Welcome to the knowledgebase wiki!
 
 Fist site
 
-link:guideline/index[startpage of guideline] +
-link:ebooks/index[startpage of ebooks] +
+link:guideline[startpage of guideline] +
+link:ebooks[startpage of ebooks] +
 
