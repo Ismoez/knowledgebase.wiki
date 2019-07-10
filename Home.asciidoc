@@ -1,3 +1,9 @@
+= home
+
 Welcome to the knowledgebase wiki!
 
 Fist site
+
+link:guideline/index[startpage of guideline] +
+link:ebooks/index[startpage of ebooks] +
+
