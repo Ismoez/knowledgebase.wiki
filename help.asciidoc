@@ -1,10 +1,10 @@
-* link:https://asciidoctor.org/docs/asciidoc-writers-guide/ [asciidoc writers guide]
+* link:https://asciidoctor.org/docs/asciidoc-writers-guide/[asciidoc writers guide]
 * link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference[asciidoc systax quick reference]
 
 Most common needed things in this Wiki: 
 
-* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#section-titles [sections]
-* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#breaks [breaks/newline]
-* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#links [links]
-* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#lists [lists]
-* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#source-code [source code]
+* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#section-titles[sections]
+* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#breaks[breaks/newline]
+* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#links[links]
+* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#lists[lists]
+* link:https://asciidoctor.org/docs/asciidoc-syntax-quick-reference/#source-code[source code]
