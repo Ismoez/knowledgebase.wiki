@@ -12,7 +12,6 @@
 . Watch Series https://s.to (SerienStream)
 . Earn a bit money https://www.questler.de
 . Earn a bit money https://www.earnstar.de
-. Buy Bitcoins https://bit4coin.net/de/bitcoins-kaufen
 . Short links https://bitly.com for amazon use partnership 
 . Real time portfolio https://coincierge.de/2018/bitcoin-portfolio-in-excel-erstellen/
 . Krypto rates https://coinmarketcap.com/
@@ -28,10 +27,13 @@
 . Buy Games https://www.humblebundle.com/
 . Buy Games https://www.instant-gaming.com/de/
 . Buy Bitcoins https://www.virwox.com
+. Buy Bitcoins https://bit4coin.net/de/bitcoins-kaufen
 . Buy Bitcoins https://www.mmoga.de 
 . Download videos or music everywhere http://jdownloader.org/
 . Save Browser with Tor and the best adblock https://brave.com 
 . display customizable skin https://www.rainmeter.net/
+. Earn money with downloads https://www.file-upload.net/
+. Better TeamViewer https://anydesk.com
 
 
 
